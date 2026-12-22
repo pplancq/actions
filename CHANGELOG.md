@@ -1,3 +1,13 @@
+## 1.1.7 (2026-12-22)
+
+### 📦 Dependencies
+
+- **deps:** update actions/setup-node digest to 8fccf15 ([#130](https://github.com/pplancq/actions/pull/130))
+- **deps:** update jdx/mise-action digest to 409a785 ([#131](https://github.com/pplancq/actions/pull/131))
+- **deps:** update jdx/mise-action digest to 3277a0f ([#128](https://github.com/pplancq/actions/pull/128))
+- **deps:** update jdx/mise-action digest to 924e7c5 ([#126](https://github.com/pplancq/actions/pull/126))
+- **deps:** update jdx/mise-action digest to 236a21c ([#123](https://github.com/pplancq/actions/pull/123))
+
 ## 1.1.6 (2026-11-09)
 
 ### 🐞 Bug Fixes
